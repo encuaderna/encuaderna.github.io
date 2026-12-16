@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artesana dominguera · Apps de artes textiles y del libro</title>
+<meta name="description" content="Apps gratuitas para dar los primeros pasos en encuadernación, tejido y crochet. Sin registro ni datos personales.">
+<style>
+  :root { --fondo:#ffffff; --texto:#111111; --suave:#333333; --acento:#0b3d6e; --borde:#111111; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size:1.125rem; line-height:1.6; background:var(--fondo); color:var(--texto); }
+  a { color:var(--acento); }
+  a:focus-visible, .boton:focus-visible { outline:4px solid #000; outline-offset:3px; }
+  .saltar { position:absolute; left:-9999px; }
+  .saltar:focus { left:1rem; top:1rem; background:#fff; padding:.5rem 1rem; }
+  header, main, footer { max-width:46rem; margin:0 auto; padding:1.5rem 1.25rem; }
+  header { border-bottom:3px solid var(--borde); }
+  h1 { font-size:2rem; margin:.2rem 0; }
+  h2 { font-size:1.5rem; margin:2rem 0 .5rem; }
+  h3 { font-size:1.2rem; margin:0 0 .25rem; }
+  p { margin:.4rem 0 .8rem; }
+  nav ul { list-style:none; padding:0; margin:1rem 0 0; display:flex; flex-wrap:wrap; gap:.75rem; }
+  nav a { display:inline-block; padding:.6rem 1rem; border:2px solid var(--borde); border-radius:6px; font-weight:600; text-decoration:none; color:var(--texto); }
+  .apps { list-style:none; padding:0; margin:0; }
+  .apps li { border:2px solid var(--borde); border-radius:8px; padding:1rem 1.1rem; margin:0 0 1rem; }
+  .boton { display:inline-block; min-height:48px; padding:.7rem 1.2rem; margin-top:.25rem; background:var(--acento); color:#fff; border-radius:6px; font-weight:700; text-decoration:none; }
+  .portal { font-weight:600; }
+  .aviso { border-left:6px solid var(--borde); padding:.5rem 1rem; background:#f2f2f2; }
+  footer { border-top:3px solid var(--borde); font-size:1rem; color:var(--suave); }
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; animation:none !important; } }
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header>
+  <p>Artesana dominguera</p>
+  <h1>Apps de artes textiles y del libro</h1>
+  <p>Apps gratuitas para dar los primeros pasos en encuadernación, tejido y crochet. Se abren en el navegador, sin registro.</p>
+  <nav aria-label="Secciones">
+    <ul>
+      <li><a href="#libro">Artes del libro</a></li>
+      <li><a href="#lanas">Lanas e hilos</a></li>
+      <li><a href="#crochet">Crochet</a></li>
+      <li><a href="#antes">Antes de usar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section id="libro" aria-labelledby="t-libro">
+    <h2 id="t-libro">Artes del libro</h2>
+    <ul class="apps">
+      <li>
+        <h3>Imposimple</h3>
+        <p>Convierte cualquier PDF en un cuadernillo listo para imprimir y coser.</p>
+        <a class="boton" href="https://encuaderna.github.io/imposimple/">Abrir Imposimple</a>
+      </li>
+    </ul>
+    <p class="portal">Más apps de encuadernación (Encuaderna, CajaLibro Fácil, EncuaTaller, Maqueteo Pro): <a href="https://encuaderna.github.io/encuaderna-apps/">portal Encuaderna Apps</a></p>
+  </section>
+
+  <section id="lanas" aria-labelledby="t-lanas">
+    <h2 id="t-lanas">Lanas e hilos</h2>
+    <ul class="apps">
+      <li>
+        <h3>Tejido a Palillos</h3>
+        <p>Para aprender y llevar tus proyectos de tejido a palillos.</p>
+        <a class="boton" href="https://encuaderna.github.io/tejido-a-palillos/">Abrir Tejido a Palillos</a>
+      </li>
+      <li>
+        <h3>Remiendos Fáciles</h3>
+        <p>Técnicas sencillas para reparar lo que se rompe.</p>
+        <a class="boton" href="https://encuaderna.github.io/remiendos-f-ciles/">Abrir Remiendos Fáciles</a>
+      </li>
+    </ul>
+    <p class="portal">Telares, tejido y bordado: <a href="https://encuaderna.github.io/lanas-e-hilos/">portal Lanas e Hilos</a></p>
+  </section>
+
+  <section id="crochet" aria-labelledby="t-crochet">
+    <h2 id="t-crochet">Crochet</h2>
+    <ul class="apps">
+      <li>
+        <h3>Ovillo</h3>
+        <p>Calculadoras de lana, patrones, diagramas y registro de tus lanas. Funciona sin internet.</p>
+        <a class="boton" href="https://encuaderna.github.io/ovillo/">Abrir Ovillo</a>
+      </li>
+      <li>
+        <h3>Crochet y Geometría</h3>
+        <p>Muestra cómo cambia la forma de un tejido al aumentar o disminuir puntos, y la matemática detrás.</p>
+        <a class="boton" href="https://encuaderna.github.io/Crochet/crochet-geometria/">Abrir Crochet y Geometría</a>
+      </li>
+    </ul>
+    <p class="portal">Todas las apps de crochet: <a href="https://encuaderna.github.io/Crochet/">portal Crochet</a></p>
+  </section>
+
+  <section id="antes" aria-labelledby="t-antes">
+    <h2 id="t-antes">Antes de usar</h2>
+    <div class="aviso">
+      <p><strong>No escribas datos personales.</strong> Ninguna de estas apps necesita tu nombre, correo, teléfono, RUT ni contraseñas.</p>
+      <p><strong>Tus datos quedan en tu dispositivo.</strong> Lo que guardes en una app se queda en ese navegador. Si borras los datos del navegador, se pierde.</p>
+      <p><strong>Usa solo esta dirección:</strong> encuaderna.github.io. Una copia en otra página puede estar modificada.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Hecho con entusiasmo por Artesana dominguera. Código en <a href="https://github.com/encuaderna">github.com/encuaderna</a>.</p>
+  <p>Contenido bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">Creative Commons Atribución 4.0</a>.</p>
+</footer>
+</body>
+</html>
